@@ -1,1 +1,1 @@
-cnt by Carrot and Niall
+CNT by Carrot and Niall
