@@ -53,10 +53,8 @@ Commands are written like this:
 ```lua
 -- Kills a player.
 commands.kill = {}
+commands.kill["name"] = "kill"
 commands.kill["command"] = function(sender, arguments, targets) -- sender is a Player object, arguments is a string table and targets is a Player table
-  if NoArguments(arguments) then
-    return
-  end
   for _, player in pairs(targets) do -- for every player in targets do
     if player.Character and player.Character.Humanoid.Health > 0 then -- if players character exists and player is alive
       player.Character:BreakJoints() -- kill player
